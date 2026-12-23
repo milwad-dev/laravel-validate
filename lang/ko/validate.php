@@ -4,6 +4,7 @@ return [
     'base64' => ':attribute유효하지 않습니다.',
     'bitcoin-address' => ':attribute유효하지 않습니다.',
     'ethereum-address' => ':attribute유효하지 않습니다.',
+    'nano-address' => ':attribute유효하지 않습니다.',
     'camel-case' => ':attribute유효하지 않습니다.',
     'capital-char-with-number' => ':attribute유효하지 않습니다.',
     'car-number' => ':attribute유효하지 않습니다.',
