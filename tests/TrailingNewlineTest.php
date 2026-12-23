@@ -31,6 +31,7 @@ class TrailingNewlineTest extends TestCase
             'LandlineNumber' => [new Rules\ValidLandlineNumber, '+98212223343'],
             'MongoObjectId' => [new Rules\ValidMongoObjectId, '507f1f77bcf86cd799439011'],
             'NameDaysWeek' => [new Rules\ValidNameDaysWeek, 'monday'],
+            'NanoAddress' => [new Rules\ValidNanoAddress, 'nano_3t6k35gi95xu6tergt6p69ck76ogmitsa8mnijtpxm9fkcm736xtoncuohr3'],
             'NationalCard' => [new Rules\ValidNationalCard, '0151016437'],
             'PascalCase' => [new Rules\ValidPascalCase, 'MilwadDev'],
             'PhoneNumber' => [new Rules\ValidPhoneNumber, '09366000000'],

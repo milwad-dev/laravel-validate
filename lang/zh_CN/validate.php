@@ -4,6 +4,7 @@ return [
     'base64' => ':attribute无效.',
     'bitcoin-address' => ':attribute无效.',
     'ethereum-address' => ':attribute无效.',
+    'nano-address' => ':attribute无效.',
     'camel-case' => ':attribute无效.',
     'capital-char-with-number' => ':attribute无效.',
     'car-number' => ':attribute无效.',

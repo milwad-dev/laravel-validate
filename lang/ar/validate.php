@@ -4,6 +4,7 @@ return [
     'base64' => ':attribute غير صالح.',
     'bitcoin-address' => ':attribute غير صالح.',
     'ethereum-address' => ':attribute غير صالح.',
+    'nano-address' => ':attribute غير صالح.',
     'camel-case' => ':attribute غير صالح.',
     'capital-char-with-number' => ':attribute غير صالح.',
     'car-number' => ':attribute غير صالح.',
