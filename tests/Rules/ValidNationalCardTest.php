@@ -32,4 +32,18 @@ class ValidNationalCardTest extends TestCase
         $validator = $this->app['validator']->make(['national_card' => '101010'], $rules)->passes();
         $this->assertFalse($validator);
     }
+
+    /**
+     * Test only one check digit is valid for the first nine digits.
+     */
+    public function test_national_code_has_one_valid_check_digit()
+    {
+        $rules = ['national_card' => [new ValidNationalCard]];
+
+        foreach (range(0, 9) as $digit) {
+            $passes = $this->app['validator']->make(['national_card' => "123456789$digit"], $rules)->passes();
+
+            $this->assertSame($digit === 1, $passes, "123456789$digit");
+        }
+    }
 }
