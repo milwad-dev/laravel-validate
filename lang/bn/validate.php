@@ -40,6 +40,8 @@ return [
     'pattern' => ':attribute বৈধ নয়.',
     'phone-number' => ':attribute বৈধ নয়.',
     'plural' => ':attribute বৈধ নয়.',
+    'landline-number' => ':attribute বৈধ নয়.',
+    'vat-id' => ':attribute বৈধ নয়.',
     'port' => ':attribute বৈধ নয়.',
     'postal-code' => ':attribute বৈধ নয়.',
     'singular' => ':attribute বৈধ নয়.',

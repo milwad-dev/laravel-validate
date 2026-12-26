@@ -40,6 +40,8 @@ return [
     'pattern' => ':attribute no és vàlid.',
     'phone-number' => ':attribute no és vàlid.',
     'plural' => ':attribute no és vàlid.',
+    'landline-number' => ':attribute no és vàlid.',
+    'vat-id' => ':attribute no és vàlid.',
     'port' => ':attribute no és vàlid.',
     'postal-code' => ':attribute no és vàlid.',
     'singular' => ':attribute no és vàlid.',

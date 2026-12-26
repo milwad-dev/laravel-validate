@@ -40,6 +40,7 @@ return [
     'pattern' => ':attribute kein gültiger.',
     'phone-number' => ':attribute kein gültiger.',
     'plural' => ':attribute kein gültiger.',
+    'vat-id' => ':attribute kein gültiger.',
     'port' => ':attribute kein gültiger.',
     'postal-code' => ':attribute kein gültiger.',
     'singular' => ':attribute kein gültiger.',
