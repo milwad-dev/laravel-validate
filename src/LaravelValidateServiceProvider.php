@@ -6,6 +6,7 @@ use Illuminate\Support\Facades\File;
 use Illuminate\Support\Facades\Validator;
 use Illuminate\Support\ServiceProvider;
 use Illuminate\Support\Str;
+use Milwad\LaravelValidate\Rules;
 use Milwad\LaravelValidate\Utils\CountryLandlineCallback;
 use Milwad\LaravelValidate\Utils\CountryPhoneCallback;
 
@@ -86,7 +87,17 @@ class LaravelValidateServiceProvider extends ServiceProvider
                 Validator::extend(
                     $rule->getFilenameWithoutExtension(),
                     function ($attribute, $value, $parameters, $validator) use ($className) {
-                        return (new $className($parameters))->passes($attribute, $value);
+                        $rule = match ($className) {
+                            Rules\ValidCountry::class => new Rules\ValidCountry(in_array($parameters[0] ?? '', ['key', 'true', '1'], true)),
+                            Rules\ValidNoHtml::class => new Rules\ValidNoHtml(in_array($parameters[0] ?? '', ['strict', 'true', '1'], true)),
+                            Rules\ValidPattern::class => new Rules\ValidPattern((int) ($parameters[0] ?? 0), $parameters[1] ?? '-'),
+                            Rules\ValidJalaliDate::class, Rules\ValidLandlineNumber::class,
+                            Rules\ValidPhoneNumber::class, Rules\ValidPlural::class,
+                            Rules\ValidSingular::class => new $className(...$parameters),
+                            default => new $className($parameters),
+                        };
+
+                        return $rule->passes($attribute, $value);
                     }
                 );
             }

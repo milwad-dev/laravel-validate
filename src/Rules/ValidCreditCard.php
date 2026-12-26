@@ -11,7 +11,14 @@ class ValidCreditCard implements Rule
      */
     public function passes($attribute, $value): bool
     {
-        $value = preg_replace('/\D/', '', $value);
+        if ((! is_string($value) && ! is_int($value)) || ! preg_match('/^\d(?:[ -]?\d){11,18}$/D', $value)) {
+            return false;
+        }
+
+        $value = str_replace([' ', '-'], '', (string) $value);
+        if (trim($value, '0') === '') {
+            return false;
+        }
 
         $numLength = strlen($value);
         $sum = 0;

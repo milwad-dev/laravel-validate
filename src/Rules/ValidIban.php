@@ -177,6 +177,10 @@ class ValidIban implements Rule
      */
     public function passes($attribute, $value): bool
     {
+        if (! is_string($value)) {
+            return false;
+        }
+
         return $this->isIbanValid($value);
     }
 

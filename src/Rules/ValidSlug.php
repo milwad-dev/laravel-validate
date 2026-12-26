@@ -11,6 +11,10 @@ class ValidSlug implements Rule
      */
     public function passes($attribute, $value): bool
     {
+        if (! is_string($value) && ! is_int($value)) {
+            return false;
+        }
+
         return preg_match('/^[a-z0-9]+(?:-[a-z0-9]+)*$/D', $value);
     }
 

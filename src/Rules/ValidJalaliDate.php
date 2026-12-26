@@ -23,7 +23,7 @@ class ValidJalaliDate implements Rule
      */
     public function passes($attribute, $value): bool
     {
-        if (! is_string($value)) {
+        if ($this->character === '' || ! is_string($value)) {
             return false;
         }
 
@@ -34,7 +34,7 @@ class ValidJalaliDate implements Rule
         }
 
         foreach ($date as $part) {
-            if (! preg_match('/^\s*-?\d{1,4}\s*$/', $part)) {
+            if (! preg_match('/^ *-?\d{1,4} *$/D', $part)) {
                 return false;
             }
         }

@@ -11,7 +11,8 @@ class ValidCapitalCharWithNumber implements Rule
      */
     public function passes($attribute, $value): bool
     {
-        return preg_match('/[A-Z]{2,}-\d+/', $value);
+        return is_string($value)
+            && preg_match('/^[A-Z]{2,}-\d+$/D', $value) === 1;
     }
 
     /**

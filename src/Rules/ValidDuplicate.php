@@ -11,9 +11,11 @@ class ValidDuplicate implements Rule
      */
     public function passes($attribute, $value): bool
     {
-        $value = str_split($value);
+        if ((! is_string($value) && ! is_int($value)) || ! mb_check_encoding((string) $value, 'UTF-8')) {
+            return false;
+        }
 
-        return collect($value)->duplicates()->isEmpty();
+        return collect(mb_str_split((string) $value, 1, 'UTF-8'))->duplicatesStrict()->isEmpty();
     }
 
     /**

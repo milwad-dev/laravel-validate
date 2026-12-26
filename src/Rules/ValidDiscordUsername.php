@@ -11,6 +11,10 @@ class ValidDiscordUsername implements Rule
      */
     public function passes($attribute, $value): bool
     {
+        if (! is_string($value)) {
+            return false;
+        }
+
         return preg_match('/^.{3,32}#[0-9]{4}$/D', $value);
     }
 

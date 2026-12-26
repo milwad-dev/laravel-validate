@@ -11,7 +11,8 @@ class ValidHashtag implements Rule
      */
     public function passes($attribute, $value): bool
     {
-        return preg_match('/^#[^ !@#$%^&*(),.?":{}|<>]*$/D', $value);
+        return is_string($value)
+            && preg_match('/^#[^\s!@#$%^&*(),.?":{}|<>]+$/uD', $value) === 1;
     }
 
     /**

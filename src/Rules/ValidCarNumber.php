@@ -11,6 +11,10 @@ class ValidCarNumber implements Rule
      */
     public function passes($attribute, $value): bool
     {
+        if (! is_string($value)) {
+            return false;
+        }
+
         return preg_match('/^[A-Z]{2}[0-9]{2}[A-Z]{2}[0-9]{4}$/D', $value);
     }
 

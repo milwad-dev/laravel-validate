@@ -3,7 +3,6 @@
 namespace Milwad\LaravelValidate\Rules;
 
 use Illuminate\Contracts\Validation\Rule;
-use MongoDB\BSON\ObjectId;
 
 class ValidMongoObjectId implements Rule
 {
@@ -12,7 +11,8 @@ class ValidMongoObjectId implements Rule
      */
     public function passes($attribute, $value): bool
     {
-        if ($value instanceof ObjectId) {
+        // The MongoDB extension is optional.
+        if (is_object($value) && is_a($value, 'MongoDB\BSON\ObjectId')) {
             return true;
         }
 

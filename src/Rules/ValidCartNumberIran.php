@@ -11,18 +11,9 @@ class ValidCartNumberIran implements Rule
      */
     public function passes($attribute, $value): bool
     {
-        $cardToArr = str_split($value);
-        $cardTotal = 0;
-        for ($i = 0; $i < 16; $i++) {
-            $c = (int) $cardToArr[$i];
-            if ($i % 2 === 0) {
-                $cardTotal += (($c * 2 > 9) ? ($c * 2) - 9 : ($c * 2));
-            } else {
-                $cardTotal += $c;
-            }
-        }
-
-        return $cardTotal % 10 === 0;
+        return (is_string($value) || is_int($value))
+            && preg_match('/^\d{16}$/D', $value)
+            && (new ValidCreditCard)->passes($attribute, $value);
     }
 
     /**

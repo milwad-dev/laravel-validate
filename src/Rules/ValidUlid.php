@@ -11,6 +11,10 @@ class ValidUlid implements Rule
      */
     public function passes($attribute, $value): bool
     {
+        if (! is_string($value)) {
+            return false;
+        }
+
         return preg_match('/^[0-7][0-9A-HJKMNP-TV-Z]{25}$/D', $value);
     }
 

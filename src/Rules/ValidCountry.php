@@ -15,6 +15,10 @@ class ValidCountry implements Rule
      */
     public function passes($attribute, $value): bool
     {
+        if (! is_string($value)) {
+            return false;
+        }
+
         $countries = config('laravel-validate.countries', []);
 
         // Check value exists in country keys
@@ -22,7 +26,7 @@ class ValidCountry implements Rule
             return array_key_exists($value, $countries);
         }
 
-        return in_array($value, $countries);
+        return in_array($value, $countries, true);
     }
 
     /**
