@@ -78,10 +78,10 @@ class ValidBitcoinAddress implements Rule
 
         // Expand the human-readable prefix "bc" into high bits, separator and low bits.
         $checksum = 1;
-        $generators = [0x3b6a57b2, 0x26508e6d, 0x1ea119fa, 0x3d4233dd, 0x2a1462b3];
+        $generators = [0x3B6A57B2, 0x26508E6D, 0x1EA119FA, 0x3D4233DD, 0x2A1462B3];
         foreach ([3, 3, 0, 2, 3, ...$words] as $word) {
             $high = $checksum >> 25;
-            $checksum = (($checksum & 0x1ffffff) << 5) ^ $word;
+            $checksum = (($checksum & 0x1FFFFFF) << 5) ^ $word;
             foreach ($generators as $bit => $generator) {
                 if ($high & (1 << $bit)) {
                     $checksum ^= $generator;
@@ -89,7 +89,7 @@ class ValidBitcoinAddress implements Rule
             }
         }
 
-        return $checksum === ($version === 0 ? 1 : 0x2bc830a3);
+        return $checksum === ($version === 0 ? 1 : 0x2BC830A3);
     }
 
     /**
