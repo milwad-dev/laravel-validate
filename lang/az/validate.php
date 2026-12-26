@@ -40,6 +40,8 @@ return [
     'pattern' => ':attribute doğru deyil.',
     'phone-number' => ':attribute doğru deyil.',
     'plural' => ':attribute doğru deyil.',
+    'landline-number' => ':attribute doğru deyil.',
+    'vat-id' => ':attribute doğru deyil.',
     'port' => ':attribute doğru deyil.',
     'postal-code' => ':attribute doğru deyil.',
     'singular' => ':attribute doğru deyil.',

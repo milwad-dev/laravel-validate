@@ -9,6 +9,6 @@ class JAPhoneValidator implements CountryPhoneValidator
      */
     public function validate($value): bool
     {
-        return preg_match('/(\d{2,3})-?(\d{3,4})-?(\d{4})/', $value);
+        return preg_match('/^(?:\+81-?|0)\d{1,2}-?\d{3,4}-?\d{4}$/D', $value);
     }
 }

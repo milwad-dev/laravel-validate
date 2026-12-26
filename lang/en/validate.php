@@ -40,6 +40,8 @@ return [
     'pattern' => 'The :attribute is not valid.',
     'phone-number' => 'The :attribute is not valid.',
     'plural' => 'The :attribute is not valid.',
+    'landline-number' => 'The :attribute is not valid.',
+    'vat-id' => 'The :attribute is not valid.',
     'port' => 'The :attribute is not valid.',
     'postal-code' => 'The :attribute is not valid.',
     'singular' => 'The :attribute is not valid.',

@@ -40,6 +40,8 @@ return [
     'pattern' => ':attribute غير صالح.',
     'phone-number' => ':attribute غير صالح.',
     'plural' => ':attribute غير صالح.',
+    'landline-number' => ':attribute غير صالح.',
+    'vat-id' => ':attribute غير صالح.',
     'port' => ':attribute غير صالح.',
     'postal-code' => ':attribute غير صالح.',
     'singular' => ':attribute غير صالح.',

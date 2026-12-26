@@ -11,6 +11,10 @@ class ValidImei implements Rule
      */
     public function passes($attribute, $value): bool
     {
+        if (! is_string($value)) {
+            return false;
+        }
+
         $imei = $value;
 
         if (strlen($imei) != 15 || ! ctype_digit($imei)) {

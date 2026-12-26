@@ -14,13 +14,17 @@ class ValidPhoneNumber implements Rule
      */
     public function passes($attribute, $value): bool
     {
+        if ((! is_string($value) && ! is_int($value)) || preg_match('/[\r\n]/', $value)) {
+            return false;
+        }
+
         if (is_string($this->code)) {
             $passes = CountryPhoneCallback::callPhoneValidator($this->code, $value);
 
             return collect($passes)->some(fn ($passe) => $passe);
         }
 
-        return preg_match('/^[+]?[(]?[0-9]{3}[)]?[-\s.]?[0-9]{3}[-\s.]?[0-9]{4,6}$/D', $value);
+        return preg_match('/^\+?(?:\(\d{3}\)|\d{3})[- .]?\d{3}[- .]?\d{4,6}$/D', $value);
     }
 
     /**

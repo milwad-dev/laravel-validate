@@ -11,6 +11,10 @@ class ValidUuid implements Rule
      */
     public function passes($attribute, $value): bool
     {
+        if (! is_string($value)) {
+            return false;
+        }
+
         return preg_match('/^[0-9a-fA-F]{8}\b-[0-9a-fA-F]{4}\b-[0-9a-fA-F]{4}\b-[0-9a-fA-F]{4}\b-[0-9a-fA-F]{12}$/D', $value);
     }
 

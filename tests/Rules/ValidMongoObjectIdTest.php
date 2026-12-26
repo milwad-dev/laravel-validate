@@ -41,7 +41,7 @@ class ValidMongoObjectIdTest extends TestCase
      */
     public function test_non_string_mongo_object_id_is_not_valid()
     {
-        foreach ([123, ['507f1f77bcf86cd799439011'], null, ''] as $value) {
+        foreach ([123, ['507f1f77bcf86cd799439011'], null, '', new \stdClass, 'MongoDB\BSON\ObjectId'] as $value) {
             $this->assertFalse((new ValidMongoObjectId)->passes('id', $value));
         }
     }

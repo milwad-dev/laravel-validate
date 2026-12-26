@@ -11,6 +11,10 @@ class ValidKebabCase implements Rule
      */
     public function passes($attribute, $value): bool
     {
+        if (! is_string($value)) {
+            return false;
+        }
+
         return preg_match('/^(?:\p{Ll}+\-)*\p{Ll}+$/uD', $value);
     }
 

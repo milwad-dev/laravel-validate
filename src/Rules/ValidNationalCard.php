@@ -11,6 +11,10 @@ class ValidNationalCard implements Rule
      */
     public function passes($attribute, $value): bool
     {
+        if (! is_string($value) && ! is_int($value)) {
+            return false;
+        }
+
         if (! preg_match('/^\d{10}$/D', $value)) {
             return false;
         }

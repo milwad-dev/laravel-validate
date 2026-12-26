@@ -1,6 +1,6 @@
 ## ValidBitcoinAddress
 
-If you want to validate your Bitcoin address you can use the `ValidBitcoinAddress` rule:
+Checks Bitcoin mainnet Base58Check addresses and SegWit addresses, including their checksums. Witness version 0 uses [Bech32](https://bips.dev/173/) and versions 1 through 16 use [Bech32m](https://bips.dev/350/).
 
 ```php
 use Milwad\LaravelValidate\Rules\ValidBitcoinAddress;

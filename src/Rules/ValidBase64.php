@@ -11,6 +11,10 @@ class ValidBase64 implements Rule
      */
     public function passes($attribute, $value): bool
     {
+        if (! is_string($value)) {
+            return false;
+        }
+
         return base64_encode(base64_decode($value, true)) === $value;
     }
 

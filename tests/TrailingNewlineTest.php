@@ -59,6 +59,7 @@ class TrailingNewlineTest extends TestCase
             'IN' => [new CountryPhoneValidator\INPhoneValidator, '+919876543210'],
             'IR' => [new CountryPhoneValidator\IRPhoneValidator, '09125555555'],
             'IT' => [new CountryPhoneValidator\ITPhoneValidator, '+39123456789'],
+            'JA' => [new CountryPhoneValidator\JAPhoneValidator, '+819012345678'],
             'KO' => [new CountryPhoneValidator\KOPhoneValidator, '+821012345678'],
             'NE' => [new CountryPhoneValidator\NEPhoneValidator, '+22799123456'],
             'NL' => [new CountryPhoneValidator\NLPhoneValidator, '+31612345678'],

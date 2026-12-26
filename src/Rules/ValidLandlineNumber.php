@@ -14,13 +14,23 @@ class ValidLandlineNumber implements Rule
      */
     public function passes($attribute, $value): bool
     {
+        if ((! is_string($value) && ! is_int($value)) || preg_match('/[\r\n]/', $value)) {
+            return false;
+        }
+
         if (is_string($this->code)) {
             $passes = CountryLandlineCallback::callLandlineValidator($this->code, $value);
 
             return collect($passes)->some(fn ($passe) => $passe);
         }
 
-        return preg_match('/^(?:\+|00)(?:[1-9]\d{0,2})(?:[ .\-]?\(?\d+\)?)+$/D', $value);
+        if (strlen($value) > 33 || ! preg_match('/^(?:\+|00)([1-9]\d*(?:[ .-]?\(\d+\)[ .-]?\d+)?(?:[ .-]\d+)*)$/D', $value, $matches)) {
+            return false;
+        }
+
+        $length = strlen(preg_replace('/\D/', '', $matches[1]));
+
+        return $length >= 7 && $length <= 15;
     }
 
     /**

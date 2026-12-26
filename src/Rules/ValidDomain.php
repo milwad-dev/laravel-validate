@@ -11,7 +11,9 @@ class ValidDomain implements Rule
      */
     public function passes($attribute, $value): bool
     {
-        return preg_match('/^(?:[-A-Za-z0-9]+\.)+[A-Za-z]{2,6}$/D', $value);
+        return is_string($value)
+            && filter_var($value, FILTER_VALIDATE_DOMAIN, FILTER_FLAG_HOSTNAME) !== false
+            && preg_match('/\.[a-z]{2,63}$/iD', $value) === 1;
     }
 
     /**

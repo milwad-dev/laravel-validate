@@ -16,6 +16,10 @@ class ValidPattern implements Rule
      */
     public function passes($attribute, $value): bool
     {
+        if ($this->length < 1 || $this->separator === '' || (! is_string($value) && ! is_int($value))) {
+            return false;
+        }
+
         $texts = explode($this->separator, $value);
 
         foreach ($texts as $text) {

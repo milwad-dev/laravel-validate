@@ -11,25 +11,12 @@ class ValidEvenNumber implements Rule
      */
     public function passes($attribute, $value): bool
     {
-        if (! is_numeric($value)) {
-            return false;
+        if (is_float($value)) {
+            return is_finite($value) && abs(fmod($value, 2)) === 0.0;
         }
 
-        $number = strval($value);
-        $number = explode('.', $number);
-
-        // Check if there is a decimal part and it's not zero
-        if (isset($number[1]) && $number[1] != 0) {
-            return false;
-        }
-
-        $number = $number[0];
-
-        if (extension_loaded('gmp')) {
-            return gmp_cmp(gmp_mod($number, '2'), '0') === 0;
-        }
-
-        return $number % 2 === 0;
+        return (is_int($value) || is_string($value))
+            && preg_match('/^[+-]?\d*[02468](?:\.0+)?$/D', $value) === 1;
     }
 
     /**

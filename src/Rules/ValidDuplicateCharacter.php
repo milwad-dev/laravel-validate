@@ -11,6 +11,10 @@ class ValidDuplicateCharacter implements Rule
      */
     public function passes($attribute, $value): bool
     {
+        if (! is_string($value) && ! is_int($value)) {
+            return false;
+        }
+
         $value = explode(',', $value);
 
         return collect($value)->duplicates()->isEmpty();

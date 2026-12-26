@@ -1,6 +1,6 @@
 ## ValidCreditCard
 
-If you want to validate credit card numbers, you can use the `ValidCreditCard` rule:
+Checks 12–19 digits using the Luhn checksum. Single spaces or hyphens may separate digits. This check cannot establish whether a card has been issued.
 
 ```php
 use Milwad\LaravelValidate\Rules\ValidCreditCard;

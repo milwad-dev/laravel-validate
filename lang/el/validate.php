@@ -40,6 +40,8 @@ return [
     'pattern' => 'Το :attribute δεν είναι έγκυρο.',
     'phone-number' => 'Το :attribute δεν είναι έγκυρο.',
     'plural' => 'Το :attribute δεν είναι έγκυρο.',
+    'landline-number' => 'Το :attribute δεν είναι έγκυρο.',
+    'vat-id' => 'Το :attribute δεν είναι έγκυρο.',
     'port' => 'Το :attribute δεν είναι έγκυρο.',
     'postal-code' => 'Το :attribute δεν είναι έγκυρο.',
     'singular' => 'Το :attribute δεν είναι έγκυρο.',

@@ -11,6 +11,10 @@ class ValidPascalCase implements Rule
      */
     public function passes($attribute, $value): bool
     {
+        if (! is_string($value)) {
+            return false;
+        }
+
         return preg_match('/^[A-Z][a-z]+(?:[A-Z][a-z]+)*$/D', $value);
     }
 

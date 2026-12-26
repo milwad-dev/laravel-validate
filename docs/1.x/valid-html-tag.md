@@ -1,6 +1,6 @@
 ## ValidHtmlTag
 
-If you want to validate the HTML tag, you can use the `ValidHtmlTag` rule:
+Checks one element with balanced nested tags, including void elements and self-closing tags. This is a structural check for simple fragments. It does not sanitize HTML or parse the full HTML language.
 
 ```php
 use Milwad\LaravelValidate\Rules\ValidHtmlTag;
