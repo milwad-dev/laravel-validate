@@ -119,14 +119,14 @@ Click any rule in the table below to see its full documentation and options.
 | 3  | [ValidCamelCase](https://github.com/milwad-dev/laravel-validate/blob/1.x/docs/1.x/valid-camel-case.md)                           | Validate camel case for ex (milwadDev)                                |
 | 4  | [ValidCapitalCharWithNumber](https://github.com/milwad-dev/laravel-validate/blob/1.x/docs/1.x/valid-capital-char-with-number.md) | Validate string for ex (MILWAD-84)                                    |
 | 5  | [ValidCarNumber](https://github.com/milwad-dev/laravel-validate/blob/1.x/docs/1.x/valid-car-number.md)                           | Validate car number for ex (KA01AB1234)                               |
-| 6  | [ValidCartNumberIran](https://github.com/milwad-dev/laravel-validate/blob/1.x/docs/1.x/valid-cart-number-iran.md)                | Validate card number for ex (1234123412341234)                        |
+| 6  | [ValidCartNumberIran](https://github.com/milwad-dev/laravel-validate/blob/1.x/docs/1.x/valid-cart-number-iran.md)                | Validate card number for ex (6280231331655562)                        |
 | 7  | [ValidCountry](https://github.com/milwad-dev/laravel-validate/blob/1.x/docs/1.x/valid-country.md)                                | Validate country name for ex (United Arab Emirates)                   |
 | 8  | [ValidCountryCode](https://github.com/milwad-dev/laravel-validate/blob/1.x/docs/1.x/valid-country-code.md)                       | Validate ISO 3166-1 country code for ex (US or USA)                   |
 | 9  | [ValidCreditCard](https://github.com/milwad-dev/laravel-validate/blob/1.x/docs/1.x/valid-credit-card.md)                         | Validate credit card for ex (4111111111111111)                        |
 | 10 | [ValidCssColor](https://github.com/milwad-dev/laravel-validate/blob/1.x/docs/1.x/valid-css-color.md)                             | Validate CSS color for ex (#fcba03, rgb(0 0 0 / 50%), oklch(0.7 0.15 180), red) |
 | 11 | [ValidDiscordUsername](https://github.com/milwad-dev/laravel-validate/blob/1.x/docs/1.x/valid-discord-username.md)               | Validate Discord username for ex (Milwad#2134)                        |
 | 12 | [ValidDomain](https://github.com/milwad-dev/laravel-validate/blob/1.x/docs/1.x/valid-domain.md)                                  | Validate domain name for ex (github.com)                              |
-| 13 | [ValidDuplicate](https://github.com/milwad-dev/laravel-validate/blob/1.x/docs/1.x/valid-duplicate.md)                            | Validate duplicate string/number for ex (1123456)                     |
+| 13 | [ValidDuplicate](https://github.com/milwad-dev/laravel-validate/blob/1.x/docs/1.x/valid-duplicate.md)                            | Validate duplicate string/number for ex (123456)                     |
 | 14 | [ValidDuplicateCharacter](https://github.com/milwad-dev/laravel-validate/blob/1.x/docs/1.x/valid-duplicate-character.md)         | Validate duplicate characters for ex (1,2,3,4,5,6,7,8,9)              |
 | 15 | [ValidEthereumAddress](https://github.com/milwad-dev/laravel-validate/blob/1.x/docs/1.x/valid-ethereum-address.md)               | Validate Ethereum address with EIP-55 checksum for ex (0x5aAeb6053F3E94C9b9A09f33669435E7Ef1BeAed) |
 | 16 | [ValidEvenNumber](https://github.com/milwad-dev/laravel-validate/blob/1.x/docs/1.x/valid-even-number.md)                         | Validate number is even for ex (1024)                                 |
@@ -149,7 +149,7 @@ Click any rule in the table below to see its full documentation and options.
 | 33 | [ValidMongoObjectId](https://github.com/milwad-dev/laravel-validate/blob/1.x/docs/1.x/valid-mongo-object-id.md)                   | Validate MongoDB ObjectId for ex (507f1f77bcf86cd799439011)           |
 | 34 | [ValidNameDaysWeek](https://github.com/milwad-dev/laravel-validate/blob/1.x/docs/1.x/valid-name-days-week.md)                    | Validate day of week (monday)                                         |
 | 35 | [ValidNanoAddress](https://github.com/milwad-dev/laravel-validate/blob/1.x/docs/1.x/valid-nano-address.md)                       | Validate Nano (XNO) address with its checksum for ex (nano_3t6k35gi95xu6tergt6p69ck76ogmitsa8mnijtpxm9fkcm736xtoncuohr3) |
-| 36 | [ValidNationalCard](https://github.com/milwad-dev/laravel-validate/blob/1.x/docs/1.x/valid-national-card.md)                     | Validate national card for ex (015016437)                             |
+| 36 | [ValidNationalCard](https://github.com/milwad-dev/laravel-validate/blob/1.x/docs/1.x/valid-national-card.md)                     | Validate national card for ex (0151016437)                             |
 | 37 | [ValidNoEmoji](https://github.com/milwad-dev/laravel-validate/blob/1.x/docs/1.x/valid-no-emoji.md)                               | Validate string without emoji for ex (Hello world)                    |
 | 38 | [ValidNoHtml](https://github.com/milwad-dev/laravel-validate/blob/1.x/docs/1.x/valid-no-html.md)                                 | Validate string without HTML                                          |
 | 39 | [ValidOddNumber](https://github.com/milwad-dev/laravel-validate/blob/1.x/docs/1.x/valid-odd-number.md)                           | Validate number is odd for ex (4321)                                  |
@@ -167,7 +167,7 @@ Click any rule in the table below to see its full documentation and options.
 | 51 | [ValidUrl](https://github.com/milwad-dev/laravel-validate/blob/1.x/docs/1.x/valid-url.md)                                        | Validate URL for ex (https://www.google.com)                          |
 | 52 | [ValidUsername](https://github.com/milwad-dev/laravel-validate/blob/1.x/docs/1.x/valid-username.md)                              | Validate username for ex (milwad)                                     |
 | 53 | [ValidUuid](https://github.com/milwad-dev/laravel-validate/blob/1.x/docs/1.x/valid-uuid.md)                                      | Validate UUID for ex (123e4567-e89b-12d3-a456-426655440000)           |
-| 54 | [ValidVatId](https://github.com/milwad-dev/laravel-validate/blob/1.x/docs/1.x/valid-vatid.md)                                    | Validate VAT ID (EU format)                                           |
+| 54 | [ValidVatId](https://github.com/milwad-dev/laravel-validate/blob/1.x/docs/1.x/valid-vatid.md)                                    | Check VAT prefix and digits                                           |
 | 55 | [ValidXHandle](https://github.com/milwad-dev/laravel-validate/blob/1.x/docs/1.x/valid-x-handle.md)                               | Validate X (Twitter) handle for ex (milwad_dev)                       |
 
 ## Configuration
@@ -186,6 +186,13 @@ Every rule is then registered under its class name, so you can write:
 
 ```php
 'phone_number' => 'required|ValidPhoneNumber',
+'office' => 'ValidLandlineNumber:IR',
+'country' => 'ValidCountry:key',
+'date' => 'ValidJalaliDate:-',
+'code' => 'ValidPattern:2,/',
+'text' => 'ValidNoHtml:strict',
+'items' => 'ValidPlural:en',
+'item' => 'ValidSingular:en',
 ```
 
 ### Custom phone & landline validators
