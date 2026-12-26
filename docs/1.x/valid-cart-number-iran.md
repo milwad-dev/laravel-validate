@@ -6,6 +6,6 @@ If you want to validate the cart Iran number, you can use the `ValidCartNumberIr
 use Milwad\LaravelValidate\Rules\ValidCartNumberIran;
 
 return [
-    'number' => ['required', new ValidCartNumberIran()], // number => 1234123412341234
+    'number' => ['required', new ValidCartNumberIran()], // number => 6280231331655562
 ];
 ```

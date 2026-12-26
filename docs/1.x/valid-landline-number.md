@@ -1,6 +1,6 @@
 ## ValidLandlineNumber
 
-If you want to validate the landline number, you can use the `ValidLandlineNumber` rule:
+Without a country option, the rule accepts an international prefix (`+` or `00`) followed by 7–15 digits. Spaces, periods, hyphens and one parenthesized area code are supported.
 
 ```php
 use Milwad\LaravelValidate\Rules\ValidLandlineNumber;

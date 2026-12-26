@@ -6,6 +6,6 @@ If you want to validate the national card, you can use the `ValidNationalCard` r
 use Milwad\LaravelValidate\Rules\ValidNationalCard;
 
 return [
-    'national-card' => ['required', new ValidNationalCard()], // national-card => 015016437
+    'national-card' => ['required', new ValidNationalCard()], // national-card => 0151016437
 ];
 ```

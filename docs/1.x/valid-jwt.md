@@ -1,6 +1,6 @@
 ## ValidJwt
 
-If you want to validate the jwt (JSON Web Token), you can use the `ValidJwt` rule:
+Checks the compact three-part JWT format, Base64URL encoding, JSON header and claims objects, and a nonempty signature segment. The header must name an algorithm other than `none`. Use a JWT library to authenticate the signature and verify claims such as expiry, issuer and audience.
 
 ```php
 use Milwad\LaravelValidate\Rules\ValidJwt;
