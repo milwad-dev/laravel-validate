@@ -3,10 +3,17 @@
 namespace Milwad\LaravelValidate\Rules;
 
 use Illuminate\Contracts\Validation\Rule;
-use Illuminate\Support\Carbon;
 
 class ValidJalaliDate implements Rule
 {
+    /**
+     * The years in which the 33-year cycle of the leap years starts again.
+     */
+    protected const CYCLE_YEARS = [
+        -61, 9, 38, 199, 426, 686, 756, 818, 1111, 1181, 1210,
+        1635, 2060, 2097, 2192, 2262, 2324, 2394, 2456, 3178,
+    ];
+
     public function __construct(
         public string $character = '/',
     ) {}
@@ -22,11 +29,17 @@ class ValidJalaliDate implements Rule
 
         $date = explode($this->character, $value);
 
-        if (count($date) <= 1) {
+        if (count($date) !== 3) {
             return false;
         }
 
-        return $this->checkValidDate(...$date);
+        foreach ($date as $part) {
+            if (! preg_match('/^\s*-?\d{1,4}\s*$/', $part)) {
+                return false;
+            }
+        }
+
+        return $this->checkValidDate((int) $date[0], (int) $date[1], (int) $date[2]);
     }
 
     /**
@@ -52,13 +65,40 @@ class ValidJalaliDate implements Rule
      */
     protected function jalaliMonthLength(int $year, int $month, int $day): int
     {
-        if (Carbon::createFromDate($year, $month, $day)->isLeapYear() && $month === 12) {
-            return 29;
+        if ($month === 12) {
+            return $this->isLeapYear($year) ? 30 : 29;
         }
         if ($month <= 6) {
             return 31;
         }
 
         return 30;
+    }
+
+    /**
+     * Checking whether the Jalali year is a leap year or not.
+     *
+     * @see https://github.com/jalaali/jalaali-js
+     */
+    protected function isLeapYear(int $year): bool
+    {
+        $start = self::CYCLE_YEARS[0];
+
+        foreach (self::CYCLE_YEARS as $next) {
+            if ($year < $next) {
+                break;
+            }
+
+            $start = $next;
+        }
+
+        $length = $next - $start;
+        $n = $year - $start;
+
+        if ($length - $n < 6) {
+            $n += intdiv($length + 4, 33) * 33 - $length;
+        }
+
+        return (($n + 1) % 33 - 1) % 4 === 0;
     }
 }
