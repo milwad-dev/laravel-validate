@@ -1,6 +1,6 @@
 This repository contains the Laravel-Validate Documentation.
 
-- [All Rules](https://github.com/milwad-dev/laravel-validate/blob/1.x/docs/1.x/all-rules.md)
+- [All Rules](https://github.com/milwad-dev/laravel-validate/tree/1.x/docs/1.x)
 
 > If you want to start validation of your application with Laravel-Validate, visit the main [Laravel-Validate](https://github.com/milwad-dev/laravel-validate) Repository.
 
