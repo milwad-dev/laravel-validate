@@ -16,6 +16,7 @@ return [
     'domain' => ':attribute не действует.',
     'duplicate' => ':attribute не действует.',
     'duplicate_character' => ':attribute не действует.',
+    'egyptian-national-id' => ':attribute не действует.',
     'even-number' => ':attribute не действует.',
     'hashtag' => ':attribute не действует.',
     'hex-color' => ':attribute не действует.',

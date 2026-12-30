@@ -16,6 +16,7 @@ return [
     'domain' => 'De :attribute is niet geldig.',
     'duplicate' => 'De :attribute is niet geldig.',
     'duplicate_character' => 'De :attribute is niet geldig.',
+    'egyptian-national-id' => 'De :attribute is niet geldig.',
     'even-number' => 'De :attribute is niet geldig.',
     'hashtag' => 'De :attribute is niet geldig.',
     'hex-color' => 'De :attribute is niet geldig.',

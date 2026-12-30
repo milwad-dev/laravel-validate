@@ -16,6 +16,7 @@ return [
     'domain' => ':attributeमान्य नहीं है।.',
     'duplicate' => ':attributeमान्य नहीं है।.',
     'duplicate_character' => ':attributeमान्य नहीं है।.',
+    'egyptian-national-id' => ':attributeमान्य नहीं है।.',
     'even-number' => ':attributeमान्य नहीं है।.',
     'hashtag' => ':attributeमान्य नहीं है।.',
     'hex-color' => ':attributeमान्य नहीं है।.',

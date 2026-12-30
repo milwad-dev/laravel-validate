@@ -16,6 +16,7 @@ return [
     'domain' => 'Невалидна вредност :attribute',
     'duplicate' => 'Невалидна вредност :attribute',
     'duplicate_character' => 'Невалидна вредност :attribute',
+    'egyptian-national-id' => 'Невалидна вредност :attribute',
     'even-number' => 'Невалидна вредност :attribute',
     'hashtag' => 'Невалидна вредност :attribute',
     'hex-color' => 'Невалидна вредност :attribute',

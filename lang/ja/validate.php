@@ -16,6 +16,7 @@ return [
     'domain' => ':attribute有効じゃない。',
     'duplicate' => ':attribute有効じゃない。',
     'duplicate_character' => ':attribute有効じゃない。',
+    'egyptian-national-id' => ':attribute有効じゃない。',
     'even-number' => ':attribute有効じゃない。',
     'hashtag' => ':attribute有効じゃない。',
     'hex-color' => ':attribute有効じゃない。',

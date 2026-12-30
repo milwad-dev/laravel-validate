@@ -16,6 +16,7 @@ return [
     'domain' => ':attribute غير صالح.',
     'duplicate' => ':attribute غير صالح.',
     'duplicate_character' => ':attribute غير صالح.',
+    'egyptian-national-id' => ':attribute غير صالح.',
     'even-number' => ':attribute غير صالح.',
     'hashtag' => ':attribute غير صالح.',
     'hex-color' => ':attribute غير صالح.',

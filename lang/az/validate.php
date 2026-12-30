@@ -16,6 +16,7 @@ return [
     'domain' => ':attribute doğru deyil.',
     'duplicate' => ':attribute doğru deyil.',
     'duplicate_character' => ':attribute doğru deyil.',
+    'egyptian-national-id' => ':attribute doğru deyil.',
     'even-number' => ':attribute doğru deyil.',
     'hashtag' => ':attribute doğru deyil.',
     'hex-color' => ':attribute doğru deyil.',

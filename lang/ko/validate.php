@@ -16,6 +16,7 @@ return [
     'domain' => ':attribute유효하지 않습니다.',
     'duplicate' => ':attribute유효하지 않습니다.',
     'duplicate_character' => ':attribute유효하지 않습니다.',
+    'egyptian-national-id' => ':attribute유효하지 않습니다.',
     'even-number' => ':attribute유효하지 않습니다.',
     'hashtag' => ':attribute유효하지 않습니다.',
     'hex-color' => ':attribute유효하지 않습니다.',

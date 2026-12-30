@@ -16,6 +16,7 @@ return [
     'domain' => 'Το :attribute δεν είναι έγκυρο.',
     'duplicate' => 'Το :attribute δεν είναι έγκυρο.',
     'duplicate_character' => 'Το :attribute δεν είναι έγκυρο.',
+    'egyptian-national-id' => 'Το :attribute δεν είναι έγκυρο.',
     'even-number' => 'Το :attribute δεν είναι έγκυρο.',
     'hashtag' => 'Το :attribute δεν είναι έγκυρο.',
     'hex-color' => 'Το :attribute δεν είναι έγκυρο.',

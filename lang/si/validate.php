@@ -16,6 +16,7 @@ return [
     'domain' => ':attribute වලංගු නොවේ.',
     'duplicate' => ':attribute වලංගු නොවේ.',
     'duplicate_character' => ':attribute වලංගු නොවේ.',
+    'egyptian-national-id' => ':attribute වලංගු නොවේ.',
     'even-number' => ':attribute වලංගු නොවේ.',
     'hashtag' => ':attribute වලංගු නොවේ.',
     'hex-color' => ':attribute වලංගු නොවේ.',

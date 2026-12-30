@@ -16,6 +16,7 @@ return [
     'domain' => ':attribute kein gültiger.',
     'duplicate' => ':attribute kein gültiger.',
     'duplicate_character' => ':attribute kein gültiger.',
+    'egyptian-national-id' => ':attribute kein gültiger.',
     'even-number' => ':attribute kein gültiger.',
     'hashtag' => ':attribute kein gültiger.',
     'hex-color' => ':attribute kein gültiger.',

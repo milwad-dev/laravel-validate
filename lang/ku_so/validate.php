@@ -16,6 +16,7 @@ return [
     'domain' => 'ئەو :attribute هەڵبژێردراوە نادروستە.',
     'duplicate' => 'ئەو :attribute هەڵبژێردراوە نادروستە.',
     'duplicate_character' => 'ئەو :attribute هەڵبژێردراوە نادروستە.',
+    'egyptian-national-id' => 'ئەو :attribute هەڵبژێردراوە نادروستە.',
     'even-number' => 'ئەو :attribute هەڵبژێردراوە نادروستە.',
     'hashtag' => 'ئەو :attribute هەڵبژێردراوە نادروستە.',
     'hex-color' => 'ئەو :attribute هەڵبژێردراوە نادروستە.',

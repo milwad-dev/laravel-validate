@@ -16,6 +16,7 @@ return [
     'domain' => ':attribute не є дійсним.',
     'duplicate' => ':attribute не є дійсним.',
     'duplicate_character' => ':attribute не є дійсним.',
+    'egyptian-national-id' => ':attribute не є дійсним.',
     'even-number' => ':attribute не є дійсним.',
     'hashtag' => ':attribute не є дійсним.',
     'hex-color' => ':attribute не є дійсним.',

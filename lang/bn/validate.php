@@ -16,6 +16,7 @@ return [
     'domain' => ':attribute বৈধ নয়.',
     'duplicate' => ':attribute বৈধ নয়.',
     'duplicate_character' => ':attribute বৈধ নয়.',
+    'egyptian-national-id' => ':attribute বৈধ নয়.',
     'even-number' => ':attribute বৈধ নয়.',
     'hashtag' => ':attribute বৈধ নয়.',
     'hex-color' => ':attribute বৈধ নয়.',

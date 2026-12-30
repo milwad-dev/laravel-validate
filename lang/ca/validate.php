@@ -16,6 +16,7 @@ return [
     'domain' => ':attribute no és vàlid.',
     'duplicate' => ':attribute no és vàlid.',
     'duplicate_character' => ':attribute no és vàlid.',
+    'egyptian-national-id' => ':attribute no és vàlid.',
     'even-number' => ':attribute no és vàlid.',
     'hashtag' => ':attribute no és vàlid.',
     'hex-color' => ':attribute no és vàlid.',

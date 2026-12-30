@@ -16,6 +16,7 @@ return [
     'domain' => 'Värdet :attribute är inte korrekt.',
     'duplicate' => 'Värdet :attribute är inte korrekt.',
     'duplicate_character' => 'Värdet :attribute är inte korrekt.',
+    'egyptian-national-id' => 'Värdet :attribute är inte korrekt.',
     'even-number' => 'Värdet :attribute är inte korrekt.',
     'hashtag' => 'Värdet :attribute är inte korrekt.',
     'hex-color' => 'Värdet :attribute är inte korrekt.',

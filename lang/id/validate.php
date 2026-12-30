@@ -16,6 +16,7 @@ return [
     'domain' => ':Attribute tidak valid.',
     'duplicate' => ':Attribute tidak valid.',
     'duplicate_character' => ':Attribute tidak valid.',
+    'egyptian-national-id' => ':Attribute tidak valid.',
     'even-number' => ':Attribute tidak valid.',
     'hashtag' => ':Attribute tidak valid.',
     'hex-color' => ':Attribute tidak valid.',

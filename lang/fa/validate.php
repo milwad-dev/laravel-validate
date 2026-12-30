@@ -16,6 +16,7 @@ return [
     'domain' => 'مقدار :attribute صحیح نمی باشد.',
     'duplicate' => 'مقدار :attribute صحیح نمی باشد.',
     'duplicate_character' => 'مقدار :attribute صحیح نمی باشد.',
+    'egyptian-national-id' => 'مقدار :attribute صحیح نمی باشد.',
     'even-number' => 'مقدار :attribute صحیح نمی باشد.',
     'hashtag' => 'مقدار :attribute صحیح نمی باشد.',
     'hex-color' => 'مقدار :attribute صحیح نمی باشد.',

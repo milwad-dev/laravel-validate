@@ -16,6 +16,7 @@ return [
     'domain' => ':attribute无效.',
     'duplicate' => ':attribute无效.',
     'duplicate_character' => ':attribute无效.',
+    'egyptian-national-id' => ':attribute无效.',
     'even-number' => ':attribute无效.',
     'hashtag' => ':attribute无效.',
     'hex-color' => ':attribute无效.',

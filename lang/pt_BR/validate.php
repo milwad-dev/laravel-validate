@@ -16,6 +16,7 @@ return [
     'domain' => 'O :attribute não é válido.',
     'duplicate' => 'O :attribute não é válido.',
     'duplicate_character' => 'O :attribute não é válido.',
+    'egyptian-national-id' => 'O :attribute não é válido.',
     'even-number' => 'O :attribute não é válido.',
     'hashtag' => 'O :attribute não é válido.',
     'hex-color' => 'O :attribute não é válido.',
