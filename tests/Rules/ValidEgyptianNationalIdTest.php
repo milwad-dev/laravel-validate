@@ -49,7 +49,6 @@ class ValidEgyptianNationalIdTest extends TestCase
         // Wrong length.
         $this->assertFalse($this->passes('3000101011234'));
         $this->assertFalse($this->passes('300010101123456'));
-        $this->assertFalse($this->passes(''));
         // Non-digit characters and surrounding whitespace.
         $this->assertFalse($this->passes('3000101011234a'));
         $this->assertFalse($this->passes(' 30001010112345'));
@@ -73,9 +72,11 @@ class ValidEgyptianNationalIdTest extends TestCase
         $this->assertFalse($this->passes('30001013012345'));
         $this->assertFalse($this->passes('30001013612345'));
         $this->assertFalse($this->passes('30001019912345'));
-        // Wrong types.
-        $this->assertFalse($this->passes(null));
-        $this->assertFalse($this->passes(true));
-        $this->assertFalse($this->passes(['30001010112345']));
+        // Wrong types and empty values, checked on the rule directly:
+        // Laravel skips non-implicit rules for empty values, so these
+        // would pass through the validator without the rule running.
+        foreach ([null, true, '', ['30001010112345']] as $value) {
+            $this->assertFalse((new ValidEgyptianNationalId)->passes('national_id', $value));
+        }
     }
 }
